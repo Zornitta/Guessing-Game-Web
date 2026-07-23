@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Serif;
+    background-color: #eeeeee;
+    min-height: 100vh;
+}
+
+.main-container {
+    display: flex;
+    width: 85%;
+    max-width: 700px;
+    justify-content: center;
+    align-items: center;
+    margin: 3rem auto;
+}
+
+main {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+    background-color: rgb(250, 233, 208);
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+
+h1 {
+    text-align: center;
+    color: rgb(61, 49, 15);
+    font-size: 38px;
+}
+
+.how-to-play-container {
+    text-align: center;
+}
+
+#how-to-play-title {
+    font-size: 28px;
+    color: rgb(199, 91, 49);
+    margin-bottom: 12px;
+}
+
+p {
+    font-family: arial;
+    font-size: 16px;
+    color: #000000;
+}
+
+.guess-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 1rem;
+    padding-bottom: 2rem;
+}
+
+#guess-input-title {
+    font-weight: bold;
+    font-size: 30px;
+    text-decoration: underline;
+    margin-bottom: 20px;
+    color: rgb(175, 6, 6);
+}
+
+.guess-container input {
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+button {
+    height: 100px;
+    width: 50%;
+    font-weight: bold;
+    font-size: 26px;
+    color: #000000;
+    background-color: #eeeeee;
+}
+
+button:hover {
+    color: rgb(175, 6, 6);
+    background-color: #d3d3d3;
+}
+
+button:active {
+    color: #fffbfb;
+    background-color: #e0b2b2;
+}
+
+#guessTries {
+    margin-top: 5px;
+    font-size: 45px;
+    color: #c72020;
+}
+
+
+.show-result-container:has(#result:empty) {
+    display: none;
+}
+
+#result.result-win {
+    text-align: center;
+    padding: 1rem 2rem 0 2rem;
+    font-size: 45px;
+    text-decoration: underline;
+    background-color: #1f8a3d;
+    color: #ffffff;
+}
+
+#result.result-lose {
+    text-align: center;
+    padding: 1rem 2rem 0 2rem;
+    font-size: 45px;
+    text-decoration: underline;
+    background-color: #000000;
+    color: #c72020;
+}
+
+#result.result-hint {
+    text-align: center;
+    padding: 1rem 2rem 0 2rem;
+    font-size: 35px;
+    text-decoration: underline;
+    background-color: #444444;
+    color: #ffffff;
+}
+
+#result.result-win + #subresult {
+    text-align: center;
+    background-color: #1f8a3d;
+    color: #ffffff;
+    padding: 0 1rem 1rem 1rem;
+}
+
+#result.result-lose + #subresult {
+    text-align: center;
+    background-color: #000000;
+    color: #c72020;
+    padding: 0 1rem 1rem 1rem;
+}
+
+#result.result-hint + #subresult {
+    text-align: center;
+    background-color:  #444444;
+    color: #ffffff;
+    padding: 0.5rem 1rem 1rem 1rem;
+}
+
+.play-again-button {
+    display: none;
+    margin-top: 20px;
+    width: 100%;
+}

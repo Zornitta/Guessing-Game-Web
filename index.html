@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Adivinhação | EBAC</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="scripts.js" defer></script>
+</head>
+<body>
+    <div class="main-container">
+        <main>
+            <h1>Jogo de Adivinhação</h1>
+            <div class="how-to-play-container">
+                <h2 id="how-to-play-title">Como Jogar?</h2>
+                <p>O jogo gerou um número inteiro aleatório entre 1 e 100.<br> Você jogador, deverá adivinhar qual é esse número.</p>
+            </div>
+            <div class="guess-container">
+                <h2 id="guess-input-title">Adivinhe!</h2>
+                <input type="number" id="number">
+                <h3>Tentativas:</h3>
+                <p id="guessTries">10</p>
+                <button id="guess-button" onclick="guessTry()">Chutar</button>
+            </div>
+            <div class="show-result-container">
+                <p class="result" id="result"></p>
+                <p class="result" id="subresult"></p>
+                <button id="play-again" class="play-again-button" onclick="restartGame()">Jogue Novamente</button>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
